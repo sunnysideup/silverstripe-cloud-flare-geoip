@@ -1,30 +1,30 @@
 {
-    "name": "sunnysideup/cloud-flare-geoip",
-    "type": "silverstripe-vendormodule",
-    "description": "Silverstripe Module that gets the Geo IP address for a website using cloudflare",
-    "keywords": [
-        "Silverstripe-CMS",
-        "CMS",
-        "Silverstripe",
-        "GeoIP",
-        "Cloudflare"
-    ],
-    "license": "BSD-3-Clause",
-    "authors": [
-        {
-            "name": "Nicolaas Francken",
-            "email": "modules@sunnysideup.co.nz",
-            "role": "lead developer"
-        }
-    ],
-    "require": {
-        "silverstripe/framework": "^4.0 || ^5.0",
-        "sunnysideup/geoip": "5.x-dev"
-    },
-    "extra": [],
-    "autoload": {
-        "psr-4": {
-            "Sunnysideup\\CloudFlare\\": "src/"
-        }
+  "name": "sunnysideup/cloud-flare-geoip",
+  "type": "silverstripe-vendormodule",
+  "description": "Silverstripe Module that gets the Geo IP address for a website using cloudflare",
+  "keywords": [
+    "Silverstripe-CMS",
+    "CMS",
+    "Silverstripe",
+    "GeoIP",
+    "Cloudflare"
+  ],
+  "license": "BSD-3-Clause",
+  "authors": [
+    {
+      "name": "Nicolaas Francken",
+      "email": "modules@sunnysideup.co.nz",
+      "role": "lead developer"
     }
+  ],
+  "require": {
+    "silverstripe/framework": "^4.0 || ^5.0",
+    "sunnysideup/geoip": "5.x-dev"
+  },
+  "extra": [],
+  "autoload": {
+    "psr-4": {
+      "Sunnysideup\\CloudFlare\\": "src/"
+    }
+  }
 }
