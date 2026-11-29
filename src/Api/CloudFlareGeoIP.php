@@ -80,7 +80,7 @@ class CloudFlareGeoIP extends Geoip
                     $code = self::get_default_country_code();
                 }
                 if ('' === $code) {
-                    $code = Config::inst()->get('CloudFlareGeoip', 'default_country_code');
+                    $code = Config::inst()->get(CloudFlareGeoIP::class, 'default_country_code');
                 }
                 Controller::curr()->getRequest()->getSession()->set('MyCloudFlareCountry', $code);
             }
