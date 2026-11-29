@@ -18,15 +18,13 @@
     }
   ],
   "require": {
-    "silverstripe/framework": "^6.0"
+    "silverstripe/framework": "^6.0",
+    "sunnysideup/geoip": "dev-main"
   },
   "extra": {},
   "autoload": {
     "psr-4": {
       "Sunnysideup\\CloudFlare\\": "src/"
     }
-  },
-  "suggest": {
-    "sunnysideup/geoip": "Removed by the Silverstripe 6 upgrade, not compatible yet (branch-not-compatible). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/geoip:dev-main"
   }
 }
