@@ -1,32 +1,32 @@
 {
-    "name": "sunnysideup/cloud-flare-geoip",
-    "type": "silverstripe-vendormodule",
-    "description": "Silverstripe Module that gets the Geo IP address for a website using cloudflare",
-    "keywords": [
-        "Silverstripe-CMS",
-        "CMS",
-        "Silverstripe",
-        "GeoIP",
-        "Cloudflare"
-    ],
-    "license": "BSD-3-Clause",
-    "authors": [
-        {
-            "name": "Nicolaas Francken",
-            "email": "modules@sunnysideup.co.nz",
-            "role": "lead developer"
-        }
-    ],
-    "require": {
-        "silverstripe/framework": "^6.0"
-    },
-    "extra": {},
-    "autoload": {
-        "psr-4": {
-            "Sunnysideup\\CloudFlare\\": "src/"
-        }
-    },
-    "suggest": {
-        "sunnysideup/geoip": "Removed by the Silverstripe 6 upgrade, not compatible yet (branch-not-compatible). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/geoip:dev-main"
+  "name": "sunnysideup/cloud-flare-geoip",
+  "type": "silverstripe-vendormodule",
+  "description": "Silverstripe Module that gets the Geo IP address for a website using cloudflare",
+  "keywords": [
+    "Silverstripe-CMS",
+    "CMS",
+    "Silverstripe",
+    "GeoIP",
+    "Cloudflare"
+  ],
+  "license": "BSD-3-Clause",
+  "authors": [
+    {
+      "name": "Nicolaas Francken",
+      "email": "modules@sunnysideup.co.nz",
+      "role": "lead developer"
     }
+  ],
+  "require": {
+    "silverstripe/framework": "^6.0"
+  },
+  "extra": {},
+  "autoload": {
+    "psr-4": {
+      "Sunnysideup\\CloudFlare\\": "src/"
+    }
+  },
+  "suggest": {
+    "sunnysideup/geoip": "Removed by the Silverstripe 6 upgrade, not compatible yet (branch-not-compatible). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/geoip:dev-main"
+  }
 }
