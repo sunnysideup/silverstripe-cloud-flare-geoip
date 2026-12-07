@@ -1,6 +1,6 @@
 # Breaking changes: 5 -> main
 
-Compared: `5` (4dd412c) -> `main` (46ed418), generated 2026-12-07.
+Compared: `5` (4dd412c) -> `main` (094e6cd), generated 2026-12-07.
 
 ## Summary
 
@@ -10,15 +10,15 @@ The module now requires Silverstripe framework 6 and `sunnysideup/geoip` `dev-ma
 
 ### PHP
 
-- `Sunnysideup\CloudFlare\Api\CloudFlareGeoIP`: the fallback for an empty country code used to read config from the string `'CloudFlareGeoip'`. It now reads it from `CloudFlareGeoIP::class` (`Sunnysideup\CloudFlare\Api\CloudFlareGeoIP`).
-  - What may break: `default_country_code` set under the old key `CloudFlareGeoip` is no longer picked up by this fallback.
-  - Fix: set `default_country_code` in YAML under `Sunnysideup\CloudFlare\Api\CloudFlareGeoIP`.
+- `Sunnysideup\CloudFlare\Api\CloudFlareGeoIP`: the fallback default country code is now read from config under the class name `CloudFlareGeoIP::class`. Before, it was read under the string `'CloudFlareGeoip'`.
+  - Likely break: a `default_country_code` value set in YAML or code for the old key `CloudFlareGeoip` is no longer picked up. The fallback then comes out empty or different.
+  - Fix: set `default_country_code` on `Sunnysideup\CloudFlare\Api\CloudFlareGeoIP` in your config.
 
 ### Configuration
 
-- Same change as above: config for `default_country_code` must be set on the fully qualified class name `Sunnysideup\CloudFlare\Api\CloudFlareGeoIP`.
+- See the PHP item above: config for the old `CloudFlareGeoip` key is no longer read (unconfirmed whether any sites used it).
 
 ### Composer
 
-- `silverstripe/framework` constraint changed from `^4.0 || ^5.0` to `^6.0`. Silverstripe 4 and 5 sites can no longer install this branch. Upgrade to Silverstripe 6 first.
-- `sunnysideup/geoip` constraint changed from `5.x-dev` to `dev-main`. Your project must be able to resolve `dev-main` of that package (stability settings and any aliases or other constraints on it may need adjusting).
+- `silverstripe/framework` changed from `^4.0 || ^5.0` to `^6.0`. Silverstripe 4 and 5 sites can no longer install this branch. Upgrade to Silverstripe 6 first.
+- `sunnysideup/geoip` changed from `5.x-dev` to `dev-main`. Make sure your project's stability settings and other constraints allow `dev-main`.
